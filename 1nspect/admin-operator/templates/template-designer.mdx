@@ -125,6 +125,18 @@ The toolbar's **Summary appears** dropdown sets where the summary goes. On TREC 
 
 If the template uses a Guided Layout summary, a warning says your canvas edits won't print. Click **Use this canvas page** to print the canvas instead.
 
+### Order Fields Table
+
+The **Order Fields Table** zone prints order details in a grid. Select the zone and click **Open Table Builder**. In the **Order Fields Table Builder**, pick a **Field** for each cell.
+
+The field list ends with an **Inspector licenses** group: one field for each license type your company offers, such as **InterNACHI CPI #** or **ASHI Certified Inspector #**, plus any license types you added yourself. The PDF prints the assigned inspector's number for that license, or leaves the cell blank if they don't hold it. It prints even when that license's **Show on reports** is off, because picking the field is your choice; **Show on reports** only controls the "all licenses" list. TREC isn't in this group, because the **TREC License #** field already prints it.
+
+Use this for reports that run under InterNACHI, such as new-construction phases or an 11-Month Warranty, so they print the CPI number instead of the TREC license. Inspectors' numbers come from **Business Ops › Users**. A published report keeps the numbers it was published with. A changed number reaches it only if you re-publish. See [Licenses and certifications](/1nspect/features/inspector-licenses).
+
+<Warning>
+**On a preamble page, blocks print in the order you added them, not where they sit on the canvas.** A table added after an Additional Info Stamp prints after all of the limitations text. Add blocks from top to bottom (for example the title, then the Order Fields Table, then the Additional Info Stamp). To reorder, delete a block and add it again.
+</Warning>
+
 ### When to use the Visual Page Designer
 
 Use it when Guided Layout doesn't give you enough control:
