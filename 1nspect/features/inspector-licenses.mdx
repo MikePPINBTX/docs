@@ -107,6 +107,7 @@ Find them under **Licenses** in the Contracts **Insert Tag** menu and the Commun
 - **Contracts:** an agreement that prints a `$License…` tag can't be sent unless the assigned inspector holds that license. It also can't be sent if no license type defines that tag. Nothing prints blank or as typed in a signed agreement. On a multi-phase order, each phase's agreement is checked against that phase's inspector.
 - **Emails:** a `$License…` tag must match a type exactly. A misspelt one (`$LicenseTRECX`) can't be saved in a template, and an older template carrying one sends without it.
 - **Report cover:** the [Cover Designer](/1nspect/admin-operator/cover-designer) has a **Licenses** group with one field per license type, plus **All Licenses** in the field tokens.
+- **Order Fields Table:** in the Visual Page Designer, the table's field list has an **Inspector licenses** group with one field per license type except TREC, which has its own **TREC License #** field. See [Template Designer › Order Fields Table](/1nspect/admin-operator/templates/template-designer#order-fields-table).
 - **TREC reports:** the TREC header's license field prints the inspector's TREC license specifically, never an InterNACHI or commercial number.
 - **Online report:** the report's general information shows a **Licenses** row listing every license marked Show on reports.
 
