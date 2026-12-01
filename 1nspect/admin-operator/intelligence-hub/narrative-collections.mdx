@@ -54,6 +54,26 @@ The main panel shows each matching entry with:
 
 Click **Add Narrative** at the top right to add a new entry. The editor captures the text, the type, the section and the report area. There is no severity field.
 
+## Saving a narrative from a report
+
+In the Report Workspace, a finding with a narrative has a **Save to Library** button. It saves the narrative to the narrative collection assigned to the inspection. Once the text is in that collection, the button becomes an **In Library** chip.
+
+Clicking **Save to Library** opens a dialog that shows what the new entry will apply to:
+
+- **Caption**: the finding's caption.
+- **Inspection type**: the inspection's type, for example Residential Resale.
+- **Subsection**: the subsection the finding is in.
+- **Tag**: the headline tag, such as Safety Deficiency, or None.
+
+**Use for all inspection types** is off by default, so the entry applies only to the inspection type it was saved from. Turn it on only if the wording suits every report type. Warranty and new-construction reports follow different rules.
+
+If your library already has a narrative for the same caption, subsection and tag, and for the same inspection type, the dialog says so and asks you to choose:
+
+- **Add as an alternative (you'll pick between them)**, which saves it next to the existing ones.
+- **Replace**, which shows the existing narrative's first line. The old entry is deactivated, not deleted.
+
+A finding with no caption, or still captioned "New Finding", can't be saved. The dialog asks you to give it a caption first.
+
 ## Duplicate finder
 
 Click **🔍 Show Duplicates (N)** to see the entries in this collection that repeat each other. A line at the top counts them, for example _"3 duplicate groups • 5 redundant entries"_. Click **← Back to all narratives** to return to the full list. If there are none, the page says _"No duplicates found"_.
