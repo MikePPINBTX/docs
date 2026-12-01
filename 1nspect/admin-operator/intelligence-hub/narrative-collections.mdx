@@ -56,18 +56,18 @@ Click **Add Narrative** at the top right to add a new entry. The editor captures
 
 ## Saving a narrative from a report
 
-In the Report Workspace, a finding with a narrative has a **Save to Library** button. It saves the narrative to the narrative collection assigned to the inspection. Once the text is in that collection, the button becomes an **In Library** chip.
+In the Report Workspace, a finding with a narrative has a **Save to Library** button. It saves the narrative to the narrative collection assigned to the inspection. Once the text is in that collection, the button becomes an **In Library** chip. If no narrative library is assigned to the inspection, the button is unavailable and its tooltip says _"No narrative library is assigned to this inspection"_.
 
-Clicking **Save to Library** opens a dialog that shows what the new entry will apply to:
+Clicking **Save to Library** opens a dialog that shows what the new entry is saved for:
 
 - **Caption**: the finding's caption.
-- **Inspection type**: the inspection's type, for example Residential Resale.
+- **Inspection type**: the inspection's type, for example Residential Resale. A Limited Scope — Foundation/Structural inspection saves as Residential Resale, because it drafts the same way.
 - **Subsection**: the subsection the finding is in.
 - **Tag**: the headline tag, such as Safety Deficiency, or None.
 
-**Use for all inspection types** is off by default, so the entry applies only to the inspection type it was saved from. Turn it on only if the wording suits every report type. Warranty and new-construction reports follow different rules.
+**Use for all inspection types** is off by default, so the entry is saved for the inspection type it came from. Turn it on only if the wording suits every report type. Warranty and new-construction reports follow different rules.
 
-If your library already has a narrative for the same caption, subsection and tag, and for the same inspection type, the dialog says so and asks you to choose:
+If your library already has a narrative for the same caption, subsection and tag, and for this inspection type (or for all types), the dialog says so and asks you to choose:
 
 - **Add as an alternative (you'll pick between them)**, which saves it next to the existing ones.
 - **Replace**, which shows the existing narrative's first line. The old entry is deactivated, not deleted.
