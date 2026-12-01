@@ -76,9 +76,49 @@ Phase inspections can carry reinspections like any other inspection. The reinspe
 
 ## 11-month warranty inspection
 
-The 11-month warranty inspection (performed before the builder's one-year warranty expires) is not a dedicated phase SoP in 1nspecT today. Set it up as a primary service in Pricing Manager that uses either your TREC or InterNACHI template with the Inspection Type set to **11-month warranty**. The AI adjusts narrative framing automatically.
+The 11-month warranty inspection is performed before the builder's one-year warranty expires. It has its own Standard of Practice, **11-Month Warranty (New Construction)**, and its own **11-Month Warranty** template, built as a builder punch list on an InterNACHI basis.
 
-An 11-month warranty inspection has no Foundation Performance Opinion. It's hidden in the Report Workspace and isn't printed in the PDF or the online report.
+### Sections
+
+The template has 6 sections and 38 subsections:
+
+| Section | Subsections |
+| --- | --- |
+| **Site and Exterior** | Grading and Drainage, Flatwork, Foundation, Exterior Walls and Trim, Exterior Doors, Garage Door and Operator, Porches, Decks and Stairs, Fences and Gates |
+| **Roof and Attic** | Roof Covering, Gutters and Downspouts, Attic Framing and Access, Insulation and Ventilation |
+| **Interior** | Walls and Ceilings, Floors, Interior Doors, Windows, Stairs and Railings, Cabinets and Countertops, Fireplace and Chimney |
+| **Electrical, Plumbing and Mechanical** | Electrical Service and Panels, Branch Circuits, Devices and Fixtures, Smoke and CO Alarms, Plumbing Supply and Fixtures, Drains and Vents, Water Heating Equipment, Gas Distribution Systems, Heating Equipment, Cooling Equipment, Ductwork and Vents, Bath and Dryer Exhaust |
+| **Appliances** | Dishwasher and Disposer, Range, Oven and Cooktop, Microwave, Range Hood |
+| **Additional Systems** | Irrigation, Septic System, Pool and Spa, Other |
+
+Septic System, Pool and Spa, and Other are for systems added to the agreement.
+
+### Ratings
+
+| Rating | Meaning |
+| --- | --- |
+| **S** — No Deficiencies Observed | Inspected; no deficiencies observed. |
+| **D** — Deficient | Inspected; deficiencies observed. |
+| **L** — Limitation | Part of it could not be inspected. Used together with S or D. |
+| **NI** — Not Inspected | None of it was inspected. |
+| **NP** — Not Present | Not on the property. |
+
+A subsection can carry more than one rating, for example **D** and **L**. The ratings aren't locked: as with the phase SoPs, clone the SoP in **SoP Manager** (**Clone to Customize**) to change them.
+
+### The report
+
+- **Preamble:** one page with the report title and the Additional Information (AIPI) text. There's no order details table by default. To add one, see [Template Designer › Order Fields Table](/1nspect/admin-operator/templates/template-designer#order-fields-table), which can also print an InterNACHI CPI number.
+- **Summary:** [Findings at a Glance](/1nspect/admin-operator/templates/template-designer#findings-at-a-glance) at the end of the report. There's no Deficiency Summary table.
+- **Narratives:** InterNACHI wording, with the builder-warranty framing. Deficiencies are tagged for the builder (Installation, Workmanship or Material Deficiency), and there's no Maintenance Recommended.
+- **No Foundation Performance Opinion.** It's hidden in the Report Workspace and isn't printed in the PDF or the online report.
+
+The AIPI text comes from **Intelligence Hub › Limitations Text (AIPI)** for the 11-Month Warranty inspection type, or from the narrative collection if that type has none. See [AIPI](/1nspect/getting-started/aipi).
+
+### Setting it up
+
+New accounts get the 11-Month Warranty template and a starter caption library on every plan, whatever standard they chose at signup. An account created before the template was released doesn't get it automatically. If yours doesn't have it, contact support to have it added.
+
+Then open your warranty service in **Business Ops › Pricing › Primary Services**. Set **Inspection Type** to **11-Month Warranty**. Under **Defaults for new inspections**, pick the 11-Month Warranty **Template** and **Caption Library**.
 
 ## Multi-phase orders
 
