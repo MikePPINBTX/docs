@@ -56,7 +56,7 @@ When Calendar is connected:
 - **Availability** — bookings on the public form read every calendar the inspector owns or can write to, and only show open slots inside their Working Schedule
 - **Event creation** — when an order is created (order wizard or Field Quote, or when a public-booking lead is converted to an order; a public booking on its own creates only a lead, so no event is written until it becomes an order), 1nspecT writes an event to the inspector's primary calendar titled `Order No- {id}`, with the clients, agents, services and fees in the description
   - **Converted quotes:** converting a single-inspection quote writes the event, if the quote names an inspector and has a booked date. A multi-phase order gets one event per phase from **Review & Send**.
-  - **Length:** the event lasts the inspection's estimated duration, plus any travel/setup buffer added to that order. An inspection with no booked date gets no event.
+  - **Length:** the event lasts the inspection's estimated duration, plus any travel/setup buffer added to that order. On a multi-phase order, each phase's event uses that phase's own length, including the add-ons assigned to it. See [Multi-phase orders](/1nspect/admin-operator/order-creation-wizard#multi-phase-orders). An inspection with no booked date gets no event.
 - **Event updates** — rescheduling an inspection updates the event; cancelling removes it
 - **Reassigning** — on an inspection with a booked date, assigning a different inspector moves the event: it's deleted from the old inspector's calendar and created on the new one's. If the new inspector hasn't connected Google Calendar, the old event is still removed and no new one is written.
 

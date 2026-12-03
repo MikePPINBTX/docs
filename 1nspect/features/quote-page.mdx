@@ -1,7 +1,7 @@
 ---
 id: "client-experience-quote-page"
 title: "Quote page"
-description: "When your client receives a quote link, they land on a branded page that shows the itemized services, the total, and an Accept action. Accepting marks the lead accepted; your office then converts it to an order."
+description: "When your client receives a quote link, they land on a branded page that shows the itemized services, the total, and an Accept action. Accepting marks the lead accepted but doesn't book the inspection; your office then converts it to an order."
 sidebarTitle: "Quote page"
 keywords:
   - "quote page"
@@ -31,7 +31,9 @@ The URL is `/quote/[leadId]` or `/quote/[tenantId]/[leadId]`. The page carries y
 - The grand total
 - An **Accept This Quote** button
 
-Accept may ask the client for their name, email and a preferred time.
+Accept may ask the client for their name, email and a preferred time, under _"We just need a few details to finalize your request."_
+
+After accepting, the client sees **Quote Accepted — Thank You**. For a quote with one primary service it reads _"We've received your acceptance. Our team will confirm your inspection time, then email your agreement and confirmation details."_ For a multi-phase quote (more than one primary service) it reads _"We've received your acceptance. A member of our team will reach out shortly to confirm your inspection schedule."_
 
 If the quote has already been accepted, the page reads **Quote Already Accepted**.
 
@@ -39,11 +41,11 @@ If the quote URL is invalid, the page shows a Quote Not Found panel. It has no l
 
 ## What happens on Accept
 
-Accept does not create an order or send an agreement:
+Accepting a quote doesn't book the inspection. There's no order, inspector, calendar event, agreement or payment yet:
 
 1. The lead is marked `quote_accepted`
-2. The **Quote Accepted** and **Booking Confirmed** triggers fire (if your workflow has steps on them)
-3. Your office still converts the lead to an order, and the agreement goes out from there
+2. The **Quote Accepted** trigger fires (if your workflow has steps on it). **Booking Confirmed** doesn't fire on Accept; it fires when the order is booked, including when you convert the quote.
+3. Your office converts the lead to an order, and the agreement goes out from there
 4. The quote link now shows the accepted state
 
 ## Converting the quote to an order
