@@ -46,6 +46,16 @@ Once at least one finding has been drafted, a strip of tiles appears above the l
 
 The strip is a tool for the inspector. It always appears after drafting, whether or not your template prints Findings at a Glance, and on the phone it's always grouped by kind, not by report section.
 
+## Singular or plural check
+
+When a drafted narrative is singular but the finding is plural, or the other way round, an amber card appears at the top of the list, above the sections: **Singular/plural check · N findings**. It's collapsed; tap **Review** to open it. Each flagged finding shows its caption, the flag (**Singular, but the finding is plural** or **Plural, but the finding is singular**), why it was flagged, and a **Make plural** or **Make singular** button. The rules are the same as on the web; see [Singular or plural doesn't match the finding](/1nspect/workflows/pre-publish-checks#singular-or-plural-doesnt-match-the-finding).
+
+The button opens a Before and After. Nothing is saved until you tap **Apply**, or **Cancel** to leave it. If the rewrite would change more than the singular or plural wording, it shows _"No safe rewrite"_ and can't be applied; edit the narrative by hand instead. Apply saves the change to the report in the cloud. If this phone has an edit to that narrative that hasn't synced yet, Apply stops with _"The narrative on this phone differs from the cloud copy. Sync, then try again."_
+
+The check runs on the server, so it needs a connection. Offline, before the narratives are drafted, or when nothing is flagged, there's no card. The card also shows on completed and published inspections. It never blocks publishing.
+
+**Readiness Audit** adds a reminder when the check has flagged narratives: _"N narratives may not match their findings in singular/plural. Review them in the Singular/plural check on the Review tab. This never blocks publishing."_ The count comes from the Review tab, so on the Ratings tab the reminder appears only after you've opened the Review tab in this session of the app.
+
 ## The five actions
 
 At the bottom of the Review screen:
