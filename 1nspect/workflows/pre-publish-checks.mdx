@@ -39,6 +39,7 @@ As you work through the report, the Narrative Review Panel evaluates each narrat
 - Recommendation wording and equipment data (see below)
 - Two findings that describe the same condition (see below)
 - A component the narrative names but you didn't record (see below)
+- A narrative written in the singular for a plural finding, or the other way round (see below)
 
 Each flag links to the finding so you can jump straight to it, fix the wording, and move on.
 
@@ -121,6 +122,21 @@ This flag is for review only and never blocks Publish. It appears in the panel's
 | **An internal part:** internal, motor, fan or blower bearings, a blower wheel, an impeller, motor windings, or grinding or shredding components, plates or elements | Your caption and note don't name any of these parts. It isn't checked on Aged Equipment Advisory findings, and "load-bearing" or a panel's "internal components" isn't flagged. |
 
 The message quotes the words it found. For floor framing and reinforcement it ends _"Name only what was observed."_ For an internal part it reads _"an internal part neither the caption nor the note records. A visual inspection does not open the unit; describe what was observed."_ Edit the sentence to describe what you observed, or add the component to your field note if you did see it.
+
+### Singular or plural doesn't match the finding
+
+These flags are for review only and never block Publish. They appear in the panel's advisories in the web Report Workspace. The check compares the Condition with the finding:
+
+| Flag | When it's flagged |
+| --- | --- |
+| **Singular, but the finding is plural** | The Condition describes one item, but the finding has two or more location tags, the caption names more than one unit (for example "(Units 1 & 2)"), or your caption or field note names the component in the plural. |
+| **Plural, but the finding is singular** | The Condition uses the plural of the caption's component, and all of these hold: the finding has one location tag or none; the caption names no unit at all (even "(Unit 2)" prevents the flag); your caption and note don't name the component in the plural; and your caption and note record no count or scope word, such as "multiple", "several" or "3 outlets". |
+
+Neither flag is checked on captions marked plural-exempt in your caption library, such as a smoke or CO alarm "tested and functional" or a whole system. Neither is checked on materials and systems that read either way, such as a roof covering, parge coat, barrier, insulation or debris.
+
+**Make plural** or **Make singular** next to the flag uses one AI rewrite, at no token cost, and shows the narrative Before and After. Nothing is saved until you click **Apply**. The rewrite changes only the number, in the headline and every bullet: the noun and the words that agree with it, such as "a" or "an", "is" or "are", "was" or "were", "it" or "they", "its" or "their", and "this" or "these". A built-in check compares the Before and After word by word. If anything else changed, such as a hedge, the trade, the tag or the scope, the dialog shows _"No safe rewrite"_ and you can't apply it; edit the narrative by hand instead. Make singular may remove "multiple" or "several"; Make plural never adds them.
+
+Linked photo captions stay as written. The Deficiency Summary follows the narrative. The phone's Review screen doesn't have this check yet. If the Report Workspace was already open before this release, reload the page to see it.
 
 ## Completeness gate
 
