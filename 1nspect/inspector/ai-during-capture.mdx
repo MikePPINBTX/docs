@@ -17,7 +17,7 @@ surfaces:
   - "mobile"
 category: "inspector"
 status: "stable"
-last_verified_against_code: "2026-11-02"
+last_verified_against_code: "2026-12-08"
 ---
 
 The AI tools on the Capture screen split into two jobs: getting data into fields (Scan Label / Reading) and building the narrative (AI Generate, Vision Scan, Smart Search). Add to Summary flags findings for the report summary. The one-button Finish & Draft Report on the Review screen handles batch drafting on the drive home. This page covers each tool in detail.
@@ -26,7 +26,7 @@ The AI tools on the Capture screen split into two jobs: getting data into fields
 
 ## Scan Label / Reading
 
-The workhorse. One button handles three things: reading a data plate, reading an instrument, or capturing a value you type yourself. It always shows a confirm screen before anything is applied.
+The workhorse. One button handles three things: reading a data plate, reading an instrument, or capturing a value you type yourself. It shows a confirm screen before anything is applied. The exception is a photo scan the phone queues because the connection is slow or missing: when the connection returns, the scan applies itself and shows a review pill for you to check.
 
 ### Reading a data plate or instrument
 
@@ -41,7 +41,7 @@ Rescanning a data plate updates the same unit instead of adding a new one. If th
 
 ### Typing a value yourself
 
-Type the caption as `field label: value` (for example, `Furnace supply air temp: 114.5°F`), then tap **Scan Label / Reading**. Everything after the colon goes to the matching field, same confirm sheet.
+Type the caption as `field label: value` (for example, `Furnace supply air temp: 114.5°F`), then tap **Scan Label / Reading**. Everything after the colon goes to the matching field, same confirm sheet. This works for any system-info field in the subsection, including location fields (`water meter location: front yard`). Put several readings in one caption by separating them with a semicolon or a new line. If the caption has a typed reading and there's also a photo, the typed value wins and no credits are used.
 
 Cost: **free**. Typed `label: value` reads are parsed on the phone and never deduct credits. Works fully offline.
 
