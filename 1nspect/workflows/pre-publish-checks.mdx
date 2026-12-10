@@ -182,6 +182,12 @@ Two ways to resolve:
 1. **Draft the narrative.** Run **AI Draft & Polish** (drafts every eligible finding, then Polish Report) or draft the finding individually.
 2. **Publish without narrative.** For a finding that doesn't need a narrative (an observation that's already documented in a related finding, say), open the review panel for that finding and sign off on Publish without narrative. The sign-off is recorded against the caller on the server, so there's an audit trail of who approved publishing without a narrative on which finding.
 
+### Photo-only items
+
+To capture a photo that shouldn't get a narrative, put one of these in its field note: **No finding**, **NF**, **No narrative**, **Skip narrative** or **No deficiency**. Each must stand as its own word or phrase, so a word like "nonfunctional" doesn't count. Batch drafting (**Finish & Draft Report** on the phone) skips the item, and it never blocks Publish.
+
+The check reads only the field note. A real deficiency whose note says "NF" also publishes with no narrative, so use these words only when you mean it.
+
 ## Aged-systems check
 
 Separately from narrative review, 1nspecT runs an aged-systems check that looks at equipment age fields (HVAC units, water heaters) and flags any equipment past its typical service life that doesn't have a related finding. This is informational, not a publish blocker: it's a prompt to confirm you intended to publish without flagging the aged equipment.
