@@ -8,7 +8,7 @@ persona: ["admin-operator", "inspector"]
 surfaces: ["web", "mobile"]
 category: "features"
 status: "stable"
-last_verified_against_code: "2026-11-02"
+last_verified_against_code: "2026-12-08"
 ---
 
 1nspecT ships two phase-inspection SoPs for new-construction work: **Phase 1 Pre-Pour** (foundation before the slab is poured) and **Phase 2 Pre-Drywall** (framing and rough-in before drywall goes up). Each has its own template, its own rating scale and its own AI narrative framing. Together they cover the two phases most new-build inspectors are hired for.
@@ -113,6 +113,32 @@ A subsection can carry more than one rating, for example **D** and **L**. The ra
 - **No Foundation Performance Opinion.** It's hidden in the Report Workspace and isn't printed in the PDF or the online report.
 
 The AIPI text comes from **Intelligence Hub › Limitations Text (AIPI)** for the 11-Month Warranty inspection type, or from the narrative collection if that type has none. See [AIPI](/1nspect/getting-started/aipi).
+
+### In the field
+
+**Rate every item.** For publishing, the warranty standard requires only that each of the 38 subsections has a rating. If something isn't there, rate it **NP**. If none of it was inspected, rate it **NI** and give the reason in Comments. If only part could be reached, rate it **L** together with **S** or **D**. On a reinspection, use **Repairs Complete**, **Repairs Not Complete** or **New Deficiency**.
+
+**System fields are optional.** None of the template's system-information fields has to be filled in before publishing: foundation type, cladding, roof and attic **Viewed From** and **Access Restrictions**, insulation, piping, water heater and HVAC types. Still fill in **Viewed From** and **Access Restrictions** for the roof and attic, because they tell the client what you couldn't reach. Where a list offers **Not visible** or **Undetermined**, those are valid answers. A phone that cached the template before it changed may still show red ✱ required markers until the template refreshes. Those markers never block publishing.
+
+**Write the caption as what you saw.** Use a full sentence, for example _Hip shingles are lifted at the rear slope._ Give the location and the count where they matter.
+- Keep a hedge like "possible". The review panel flags a draft that drops one (see [Pre-publish checks](/1nspect/workflows/pre-publish-checks)).
+- Put readings, measurements and the cause you saw in the field note. The AI won't supply a cause or a reading you didn't record.
+- Avoid a colon followed by a space in a plain description. The phone reads the text after it as a location (see [Capture screen › A colon marks a location](/1nspect/inspector/capture-screen#a-colon-marks-a-location)).
+
+**The AI picks the tag.** You don't pick a finding tag: the AI chooses it from your caption and field note when it drafts. Every deficiency on a warranty report gets a tag for the builder:
+
+| Tag | Use |
+| --- | --- |
+| **Workmanship Deficiency** | Poor execution by the builder or a tradesperson. |
+| **Installation Deficiency** | The material is fine but was installed wrong. |
+| **Material Deficiency** | The material itself is defective or wrong for the job. |
+| **Performance Deficiency** | It leaks, is broken or doesn't operate. |
+| **Safety Deficiency** | Immediate risk to life, limb or fire safety. |
+| **Active Leak** | Water escaping supply or drain piping, the water heater, a fixture or an appliance connection. Not roof or wall water. |
+
+To steer the tag, start the field note with _Installation_ or _Safety_, or put _workmanship_ or _material deficiency_ anywhere in it.
+
+**Scan the data plates.** For the water heater, air handler, condenser and coil, photograph the plate and tap **Scan Label / Reading** to fill the fields the plate shows. See [AI during capture](/1nspect/inspector/ai-during-capture).
 
 ### Setting it up
 
