@@ -18,7 +18,7 @@ surfaces:
   - "web"
 category: "admin-operator"
 status: "stable"
-last_verified_against_code: "2026-11-05"
+last_verified_against_code: "2026-12-10"
 ---
 
 The Report Workspace is the per-inspection review and publish surface. Open any inspection from Inspection Details, then open its **Reports** tab to land here. Two top-level tabs across the page, every finding reviewable inline, AI tools above and per-finding, and the Publish and Deliver actions at the top.
@@ -55,6 +55,29 @@ Each finding is editable inline:
 - Photos and video (add, replace, reorder, move between sections, link)
 - Reference snippet (if attached)
 - Summary flag
+
+The **Inspection Findings (N)** heading counts findings only. A photo-only item doesn't count: that's one whose field note says **No finding**, **NF**, **No narrative**, **Skip narrative** or **No deficiency**, and that has no narrative. When there are any, the heading adds **+ N photo-only (no finding)**, and the photos still show in their subsections. Write a narrative for one and it counts again. See [Photo-only items](/1nspect/workflows/pre-publish-checks#photo-only-items).
+
+### Rating hints
+
+On a standard with a **D** rating, a short amber note in italics appears beside a rated subsection's rating boxes when the rating and the findings disagree:
+
+- **rated D, no deficiency finding**: the subsection is rated D, but none of its findings has a narrative tagged as a deficiency.
+- **deficiency finding, not rated D**: a finding's narrative is tagged as a deficiency, but the subsection isn't rated D.
+
+Findings tagged Acceptable Performance, Informational, Aged Equipment Advisory or Inspection Limitation don't count as deficiencies, and neither do findings with no narrative yet. The hint is a reminder only. It changes nothing and doesn't block Publish.
+
+### Cover photo
+
+The cover photo box takes a JPEG or PNG. Drop one on it or click it to upload or replace the cover, which replaces the photo taken on the phone.
+
+To level a crooked cover, click **Straighten** at the photo's top right. In **Straighten cover photo**:
+
+- Drag the slider (up to 15° either way) to line the photo up with the grid, or use **−0.5°** and **+0.5°** for small steps.
+- **Rotate 90° left** and **Rotate 90° right** turn it on its side.
+- **Reset** undoes your changes.
+
+**Save as cover** saves a straightened copy, enlarged just enough that no blank corners show, and uses it as the cover in the PDF and in Cover Designer. The original is kept: **Restore original** appears next to **Straighten** and puts it back. Uploading a new cover photo replaces both.
 
 ### Marking up a photo on the web
 
