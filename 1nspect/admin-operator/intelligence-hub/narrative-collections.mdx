@@ -74,6 +74,23 @@ If your library already has a narrative for the same caption, subsection and tag
 
 A finding with no caption, or still captioned "New Finding", can't be saved. The dialog asks you to give it a caption first.
 
+## Library narratives fill findings before drafting
+
+When an inspector runs **Finish & Draft Report**, 1nspecT checks the inspection's narrative library before it calls the AI. A finding is filled with a library narrative, word for word, when all of these are true:
+
+- Its narrative is empty, and nobody has edited it.
+- It has no field note. A note goes to the AI, so the draft can use what the note says about this house.
+- It isn't a Vision Scan finding or an extra photo of another finding.
+- Exactly **one** active entry in the library matches it. The entry must have the same caption up to any colon, be in the same subsection, and be saved for this inspection type or for all types.
+
+If two or more entries match (for example, alternatives you saved with **Add as an alternative**), the AI drafts the finding as before. Nothing is filled if the inspection has no narrative library assigned.
+
+A filled finding uses no AI. The report's flat 50-credit draft charge applies only when at least one finding goes to the AI. If every remaining finding fills from the library, the Finish & Draft costs nothing and runs even with fewer than 50 credits.
+
+This happens only on the phone's **Finish & Draft Report**. **AI Draft & Polish** in the Report Workspace still drafts every empty finding with the AI.
+
+**Keep captions consistent.** A caption that reads the same as your library entry is the one that gets filled. Pick captions from the caption library on the phone instead of retyping them. Put a location after a colon (`Loose receptacle: primary bedroom`), because it doesn't affect the match. Leave the field note empty when the library narrative says everything that's needed.
+
 ## Duplicate finder
 
 Click **🔍 Show Duplicates (N)** to see the entries in this collection that repeat each other. A line at the top counts them, for example _"3 duplicate groups • 5 redundant entries"_. Click **← Back to all narratives** to return to the full list. If there are none, the page says _"No duplicates found"_.
