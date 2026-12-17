@@ -105,6 +105,15 @@ First, a blank finding with no field note whose caption matches exactly one narr
 
 Cost: 50 AI credits per report, or nothing if every finding fills from your library. Most inspectors use Finish & Draft on the drive back to the office. When drafts finish, Review shows a 6-second banner (there's no push notification).
 
+### Automatic roof limitations
+
+Before drafting, Finish & Draft writes an Inspection Limitation for each roof subsection from what you recorded in its **Viewed From** and **Access Restrictions** fields. It uses no AI and costs nothing.
+
+- **Roof Covering** gets one when you recorded any access restriction, or when the roof wasn't walked (for example, viewed from a ladder at the eaves, a drone or the ground). The Roof Covering rating also gets NI.
+- **Roof Structure and Attic** gets one when you recorded any access restriction, or the attic was viewed from the access opening only, from the framing only, or not entered. Viewed from the equipment platform or walked, with no restriction, gives none. The rating isn't changed.
+
+Neither is added when the subsection already has a limitation, for example one you dictated or one drafted earlier. **AI Draft & Polish** in the Report Workspace adds the same limitations before it drafts.
+
 ## Save to Narrative Library
 
 **Save to Narrative Library** saves a finding's narrative to your library for reuse. It's free.
