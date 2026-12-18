@@ -105,6 +105,22 @@ First, a blank finding with no field note whose caption matches exactly one narr
 
 Cost: 50 AI credits per report, or nothing if every finding fills from your library. Most inspectors use Finish & Draft on the drive back to the office. When drafts finish, Review shows a 6-second banner (there's no push notification).
 
+### Automatic limitations
+
+Before drafting, Finish & Draft writes an Inspection Limitation in three subsections from what you recorded in their vantage and access-restriction fields. It uses no AI and costs nothing.
+
+- **Roof Covering** (**Viewed From** and **Access Restrictions**) gets one when you recorded any access restriction, or when the roof wasn't walked (for example, viewed from a ladder at the eaves, a drone or the ground). NI is added to the rating.
+- **Roof Structures and Attics** (**Viewed From** and **Roof Structure Access Restrictions**) gets one when you recorded any access restriction, or the attic was viewed from the access opening only, from the framing only, or not entered. Viewed from the equipment platform or walked, with no restriction, gives none. NI is added to the rating.
+- **Foundations** (**Crawlspace Vantage Point** and **Crawlspace Access Restrictions**) gets one when the crawlspace was only partly entered, viewed from the access opening, vents or skirting, or not entered, or when you recorded any access restriction. A slab home leaves both fields blank, so nothing is added. NI isn't added here; rate it yourself if it applies.
+
+The Condition names your vantage point and then the restrictions as you picked them, for example _"Access to the remaining areas was restricted by insulation covering structural members and by ductwork or mechanicals obstructing access."_ NI is added alongside any rating the subsection already has, and never twice. It's always NI, on InterNACHI reports too.
+
+None is added when the subsection already has a limitation for that area. For the roof subsections that means a drafted limitation, a finding captioned as an access restriction, a limitation, or inaccessible or not entered, a field note that mentions a limitation, or an NI rating. Foundations carries other limitations, so there it means a drafted limitation that mentions the crawlspace, or a finding whose caption or note mentions the crawlspace and a restriction (such as inaccessible or not entered); an NI rating alone doesn't count. Each is written once. If you delete it, it doesn't come back on a later draft, and changing the fields afterwards doesn't update its text, so edit it by hand. **AI Draft & Polish** in the Report Workspace adds the same limitations before it drafts.
+
+A recorded crawlspace restriction is also passed to the Foundation Performance Opinion, so the opinion can say its view was limited.
+
+Every limitation's Recommendation ends _"if further verification of its condition is desired"_ (or "their condition"), unless it already ends with its own "if" clause, such as "if an evaluation is desired".
+
 ## Save to Narrative Library
 
 **Save to Narrative Library** saves a finding's narrative to your library for reuse. It's free.
