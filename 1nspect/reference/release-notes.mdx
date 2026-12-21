@@ -64,6 +64,7 @@ Starting with the November 2026 catch-up below, release notes are published to t
 - **Limitation wording.** Each limitation's Condition names your vantage point and then the restrictions as you picked them. Every limitation's Recommendation ends "if further verification of its condition is desired", unless it already has its own "if" clause.
 - **Limitation and NI review flags.** The Narrative Review Panel flags a limitation in a subsection not rated NI (or L), an NI (or L) subsection with no limitation, and a foundation opinion that leaves out a restricted crawlspace. They never block Publish. See [Limitations and NI](/1nspect/workflows/pre-publish-checks#limitations-and-ni).
 - **AI Draft & Polish matches Finish & Draft.** In the Report Workspace, AI Draft & Polish now adds the automatic limitations, and drafts (or fills from your library) findings that have only a caption, with no field note. It used to skip those, so a report drafted on the web could differ from one drafted on the phone.
+- **The oven reading drives the oven finding.** When **Oven Tested Temperature** is outside 350°F ±25°F and no oven-temperature finding was captured, Finish & Draft and AI Draft & Polish add _"Oven failed to operate within 25°F of 350°F set point"_ with the measured temperature. A library-filled oven finding states the reading, and the Report Workspace flags an oven finding that contradicts the reading. See [Automatic oven finding](/1nspect/inspector/ai-during-capture#automatic-oven-finding).
 
 ### Fixes
 
