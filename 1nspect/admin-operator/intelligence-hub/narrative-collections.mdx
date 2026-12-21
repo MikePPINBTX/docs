@@ -79,7 +79,7 @@ A finding with no caption, or still captioned "New Finding", can't be saved. The
 When an inspector runs **Finish & Draft Report** on the phone, or you run **AI Draft & Polish** in the Report Workspace, 1nspecT checks the inspection's narrative library before it calls the AI. A finding is filled with a library narrative, word for word, when all of these are true:
 
 - Its narrative is empty, and nobody has edited it.
-- It has no field note. A note goes to the AI, so the draft can use what the note says about this house.
+- It has no field note, or its note only adds detail to the Condition (see [Findings with a field note](#findings-with-a-field-note)).
 - It isn't a Vision Scan finding or an extra photo of another finding.
 - Exactly **one** active entry in the library matches it. The entry must have the same caption up to any colon, be in the same subsection, and be saved for this inspection type or for all types. The caption match ignores capital letters, punctuation and extra spaces, so "Loose Receptacle." matches "loose receptacle". The subsection can be in another template, as long as its title is the same.
 
@@ -89,14 +89,35 @@ A filled finding uses no AI. The report's flat 50-credit draft charge applies on
 
 In the Report Workspace, the notice when drafting finishes counts both, for example _"✓ 3 narratives drafted & saved, 5 filled from your library"_. Narratives filled from the library aren't polished in the same run. If the Report Workspace was already open before this change, reload the page to get it.
 
+### Findings with a field note
+
+A field note no longer always costs you the library narrative. When the caption matches exactly one library entry and the note only adds facts, such as where, which part or how much, the library narrative is used and the AI works your note into the **Condition** only. The **Analysis** and **Recommendation** stay word for word from the library. The rewritten Condition is checked: every word in it must come from the library Condition, the caption or your note. If it doesn't pass, the finding gets a full AI draft instead.
+
+The finding gets a full AI draft, as before, when the note:
+
+- names a tag, such as "Safety hazard";
+- gives a remedy, such as "plumber to repair";
+- says what could happen, such as "may allow water entry";
+- gives a cause, such as "consistent with settlement" or "likely".
+
+A note that's only a label, such as "Limitation", "Informational", "No finding" or "Standards update", is compared with the library entry's tag. If they agree, the library narrative is used as it is. If they don't (for example "Movement" on a door entry), the finding gets a full AI draft.
+
+This happens in **Finish & Draft Report** on the phone and **AI Draft & Polish** in the Report Workspace. Drafting one finding at a time on the phone during capture still uses the AI and doesn't use the library. In the Report Workspace, the notice counts these separately, for example _"5 filled from your library, 2 from your library with your note added"_. A label that agrees with the tag, or a note that adds nothing new, leaves the library text unchanged, so that finding counts as a plain library fill.
+
+Library fills, including ones with your note added, never cost credits. The flat 50 applies only when at least one finding needs a full AI draft.
+
+Only the Report Workspace marks these findings, with the **Library + your note** chip. The phone's Review screen shows no library badge on them, because the Condition no longer matches the library text word for word.
+
 ### In the Report Workspace
 
 - **From your library** chip: shows on a finding that was filled from the library, for as long as its narrative is still the library text word for word. Editing the text removes the chip. On these findings it takes the place of the **In Library** chip.
+- **Library + your note** chip: shows instead when the AI worked your field note into the library Condition. Its tooltip says the Analysis and Recommendation are the library's, word for word. Editing the text removes the chip.
 - **Pick from library (N)**: shows on a finding whose caption matched two or more library narratives, so the AI drafted it. Click it to open a dialog with the current narrative and each library option. Click **Use this one** under an option to replace the narrative with that text, word for word. Click **Keep current narrative** to keep what's there and hide the button for that finding. Only active library entries are offered, and the button goes away if fewer than two of the matching entries are still active.
+- **Similar in library (N)**: shows on a finding whose caption has no exact match in the library, when the library has an entry whose caption means the same thing, for example the same defect and component in a different word order, singular instead of plural, or with a location word. These near matches are never filled automatically; only an exact caption match is. Click the button to see the current narrative and the suggested entries, then pick one with **Use this one** or keep the AI draft with **Keep current narrative**, which hides the button for that finding. If the finding has a field note, the dialog reminds you that the library narrative is used word for word without it, so check that it still says what your note says. The button doesn't show on a finding that already has a library chip or a **Pick from library** button. It's in the Report Workspace only, not on the phone.
 
 The phone's Review screen has the same badge and picker. See [Review screen › Library narratives](/1nspect/inspector/review-screen#library-narratives).
 
-**Keep captions consistent.** A caption that reads the same as your library entry is the one that gets filled. Pick captions from the caption library on the phone instead of retyping them. Put a location after a colon (`Loose receptacle: primary bedroom`), because it doesn't affect the match. Leave the field note empty when the library narrative says everything that's needed.
+**Keep captions consistent.** A caption that reads the same as your library entry is the one that gets filled. Pick captions from the caption library on the phone instead of retyping them. Put a location after a colon (`Loose receptacle: primary bedroom`), because it doesn't affect the match. Keep field notes to the facts of this house (where, which part, how much); a note that adds a cause, a consequence or a remedy sends the finding to a full AI draft.
 
 ## Duplicate finder
 
