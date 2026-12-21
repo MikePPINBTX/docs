@@ -153,6 +153,17 @@ These flags are for review only and never block Publish.
 
 See [Automatic limitations](/1nspect/inspector/ai-during-capture#automatic-limitations).
 
+### Oven temperature
+
+These flags are for review only and never block Publish. Neither shows unless **Oven Tested Temperature** has a reading.
+
+| Flag | When it's flagged |
+| --- | --- |
+| **Oven finding contradicts the recorded temperature** | The finding says the oven operated within 25°F of the 350°F set point, but the recorded reading is outside it, or the other way round. Before drafting, the caption decides what the finding says; after drafting, the narrative's tag does. Correct the reading or the finding. |
+| **Oven temperature differs from the recorded reading** | The Condition states a different temperature from the one recorded in **Oven Tested Temperature**. |
+
+See [Automatic oven finding](/1nspect/inspector/ai-during-capture#automatic-oven-finding).
+
 ### Singular or plural doesn't match the finding
 
 These flags are for review only and never block Publish. They appear in the panel's advisories in the web Report Workspace. The check compares the Condition with the finding:
