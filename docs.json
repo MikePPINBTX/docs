@@ -354,6 +354,41 @@
       "source": "/1nspect/admin-operator/intelligence-hub/smart-comments",
       "destination": "/1nspect/admin-operator/intelligence-hub/overview",
       "permanent": true
+    },
+    {
+      "source": "/mobile",
+      "destination": "/1nspect/inspector/overview",
+      "permanent": true
+    },
+    {
+      "source": "/mobile/overview",
+      "destination": "/1nspect/inspector/overview",
+      "permanent": true
+    },
+    {
+      "source": "/quickstart",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/development",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/api-reference/:slug*",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/essentials/:slug*",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/ai-tools/:slug*",
+      "destination": "/",
+      "permanent": true
     }
   ]
 }
