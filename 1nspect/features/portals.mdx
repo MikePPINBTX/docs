@@ -19,14 +19,14 @@ surfaces:
   - "web"
 category: "features"
 status: "stable"
-last_verified_against_code: "2026-11-09"
+last_verified_against_code: "2026-12-28"
 ---
 
 The client portal is the branded web page your client uses from first touch to final report. Sign the agreement, pay the invoice, see payment methods, download the invoice PDF, and open the published report when it's ready. No account to create: the client reaches the portal through a magic link in their email.
 
 ## Where the client lands
 
-The URL is `/client-portal/[portalSlug]`. The portal slug is derived from the client's email plus your tenant, so each client has a stable, personal URL. The portal link is created when the agreement is sent. An email carries the link only if its template includes the portal-link variable, so add it to every Communications template where you want the client to have it.
+The URL is `/client-portal/[portalSlug]`. The portal slug is built from the client's email and your account with a secret key held by 1nspecT, so each client has a personal URL that stays the same from order to order but can't be worked out from their email. The portal link is created when the agreement is sent. An email carries the link only if its template includes the portal-link variable, so add it to every Communications template where you want the client to have it.
 
 ## Sections on the page
 
@@ -91,6 +91,12 @@ The client pays through the respective app, then your admin clicks **Mark as Pai
 ## Portal link safety
 
 The portal slug is non-guessable. Even so, treat the link as personal: anyone with the link can read the invoices and the published report (once unlocked). Clients should not forward it to anyone except their own co-client or agent.
+
+### Replaced portal links
+
+On December 28, 2026, every existing client portal link was replaced for security. An old link no longer opens the portal. It shows: _"This portal link has been replaced for your security. Please contact_ your company name _at_ your support email _for a new link."_
+
+To give a client a working link, resend their agreement or invoice email. It carries the new link, as long as its template includes a portal, contract or payment link (`$ClientPortalLink`, `$ContractLink` or `$PaymentLink`; the payment link is only added while the order is unpaid).
 
 ## Related
 

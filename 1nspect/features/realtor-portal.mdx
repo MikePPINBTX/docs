@@ -8,7 +8,7 @@ persona: ["admin-operator"]
 surfaces: ["web"]
 category: "features"
 status: "stable"
-last_verified_against_code: "2026-11-02"
+last_verified_against_code: "2026-12-28"
 ---
 
 The Realtor Portal is a branded, agent-facing web page where real-estate agents who refer business to you can see every inspection you've done for them. Agents sign in with an email magic link; no account creation. One place for an agent to see their book of business with your company.
@@ -24,10 +24,10 @@ The URL is `/portal/[tenantSlug]`. Your tenant slug is derived from your company
 The sign-in panel reads: _"Enter the email address your inspector has on file. We'll send you a secure sign-in link."_
 </Step>
 <Step title="We send the link">
-1nspecT sends a Firebase-powered magic link to the email. The link is valid for 90 days.
+1nspecT sends a sign-in link only if the email is the buyer's agent on one of your inspections. The page shows **Check your email** either way, so it never reveals whether an email is on file. The link expires in 1 hour and can only be used once. An email can be sent at most 3 links an hour.
 </Step>
 <Step title="Agent clicks the link">
-The link opens the portal with the agent authenticated. On subsequent visits inside the 90 days, the agent stays signed in.
+The link opens the portal with the agent signed in.
 </Step>
 <Step title="The agent sees their inspections">
 The page header reads **Your Inspections** and lists up to the 50 most recent inspections where the agent's email is the buyer's agent email on your orders.
@@ -54,8 +54,9 @@ There is no repair-request action on the cards. Agents reach the Repair Request 
 ## When the magic link doesn't arrive
 
 - Check spam / junk
-- Make sure the agent used the email address you have on file. The link is sent to whatever address is entered, but if it doesn't match the buyer's agent email on any of your orders, the agent signs in to an empty list
-- The link is one-time; a second request invalidates the first
+- Make sure the agent used the email address you have on file. A link is sent only when the address is the buyer's agent email on one of your inspections. To let an agent in, add their email as the buyer's agent on the order
+- The link expires after 1 hour and works once. Request a new one if it has expired
+- An email gets at most 3 links an hour. After that, wait before requesting again
 
 ## Related
 
