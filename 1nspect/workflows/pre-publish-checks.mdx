@@ -41,6 +41,7 @@ As you work through the report, the Narrative Review Panel evaluates each narrat
 - A component the narrative names but you didn't record (see below)
 - A narrative written in the singular for a plural finding, or the other way round (see below)
 - Detail your caption or note didn't record, and new-construction wording (see below)
+- Findings that don't agree with each other or with the foundation opinion (see below)
 
 Each flag links to the finding so you can jump straight to it, fix the wording, and move on.
 
@@ -148,7 +149,7 @@ These flags are for review only and never block Publish.
 | Flag | When it's flagged |
 | --- | --- |
 | **Limitation without NI** | A finding is an Inspection Limitation, but its subsection isn't rated NI (or L on an InterNACHI report). Add the rating, or leave it if this limitation doesn't need one. |
-| **NI without a limitation** | A subsection is rated NI (or L) with no limitation finding and no access restriction recorded. Say what wasn't inspected, or remove the rating. |
+| **NI without a limitation** | A subsection is rated NI (or L) with no limitation finding and no access restriction recorded. Say what wasn't inspected, or remove the rating. A limitation in another subsection that names this one counts: one Walls limitation covering walls, floors and receptacles answers the NI on Ceilings and Floors and on Branch Circuits. |
 | **Opinion omits crawlspace limit** | Crawlspace access was restricted, but the foundation opinion doesn't say its view was limited. |
 | **Repair step in a limitation** | A limitation's Recommendation asks for a repair (repair, clear, correct, fix, replace or remove) without an "if". A limitation names what wasn't inspected, so make the repair conditional or remove it. "Replace it as needed" isn't flagged. |
 | **Limitation says it was evaluated** | A limitation says something "was evaluated" or "were evaluated", which contradicts it. "Was evaluated only from the ground" and similar wording with only, partially, from, through or at aren't flagged. |
@@ -180,6 +181,29 @@ Neither flag is checked on captions marked plural-exempt in your caption library
 **Make plural** or **Make singular** next to the flag uses one AI rewrite, at no token cost, and shows the narrative Before and After. Nothing is saved until you click **Apply**. The rewrite changes only the number, in the headline and every bullet: the noun and the words that agree with it, such as "a" or "an", "is" or "are", "was" or "were", "it" or "they", "its" or "their", and "this" or "these". A built-in check compares the Before and After word by word. If anything else changed, such as a hedge, the trade, the tag or the scope, the dialog shows _"No safe rewrite"_ and you can't apply it; edit the narrative by hand instead. Make singular may remove "multiple" or "several"; Make plural never adds them.
 
 Linked photo captions stay as written. The Deficiency Summary follows the narrative. On the phone, the same check is on the Review tab; see [Review screen › Singular or plural check](/1nspect/inspector/review-screen#singular-or-plural-check). If the Report Workspace was already open before this release, reload the page to see it.
+
+### Report consistency
+
+In the Report Workspace, these warnings compare findings with each other, with the foundation opinion and with what you recorded. They are warnings only: they never block Publish and never change your text.
+
+| Warning | When it's flagged |
+| --- | --- |
+| **P.E. differs from the foundation opinion** | A movement finding sends it to a licensed Professional Engineer now while the foundation opinion says to monitor, or the other way round. |
+| **Same structure as a P.E. evaluation** | Another finding covers a structure a P.E. is already evaluating, such as a porch roof, ledger, sub-fascia or rafters. |
+| **One P.E. evaluation, several names** | Findings name the same P.E. evaluation in different words, such as "the roof framing" and "the roof structure". |
+| **Movement finding not in the foundation opinion** | A Structural Deficiency whose caption records movement (such as deflection or stair-step cracking) wasn't one of the findings the foundation opinion was generated from. Only checked once an opinion has been generated; roof framing, sheathing, eave and fascia captions are left out. |
+| **One event, two write-ups** | One clog or leak is written up twice, naming different parts. |
+| **Term spelled more than one way** | The report spells a term two ways, such as sub-fascia and subfascia, or shut-off and shutoff. The verb "shut off" isn't flagged. |
+| **Library narrative names a different defect** | A library-filled narrative's headline names a defect the caption doesn't, such as "spalled" when the caption says "cracking". |
+| **GFCI Condition leaves out a tagged place** | A GFCI finding's Condition lists places but leaves out one the location tags name. A Condition that says "all" or "every" isn't flagged. |
+| **"Multiple" on a single finding** | The narrative says "multiple" on a single finding: one location tag, a singular caption, and nothing plural in the caption or note. |
+| **Year nobody recorded** | The narrative states a year that isn't in the caption, field note, location tags, spec fields or year built. |
+| **Year differs from a spec field** | The narrative's year doesn't match the year recorded in a spec field. |
+| **Mechanism or capacity nobody measured** | The narrative claims something nobody measured, such as shear strength, that a part "relies entirely" on another, spores or indoor air quality. Hedged mold growth as part of a moisture chain isn't flagged. |
+| **Open exterior joint, Analysis hidden** | The caption describes an exterior trim, siding, fascia, soffit, stucco or veneer joint that is open, separating or pulling away, its Analysis is hidden, and the Analysis doesn't already say water can get behind the cladding. Interior captions aren't flagged. |
+| **"Removed", not tagged Installation Deficiency** | The caption says something was removed ("has been removed", "was removed"), but the finding isn't tagged Installation Deficiency. |
+
+**Show all warned Analyses (N)** on the warning list shows the Analysis in the report for every finding warned for a hidden Analysis: open exterior joints, and safety or summary findings whose Analysis is hidden. It asks you to confirm first, then saves right away using each finding's own show-Analysis setting, so you can hide any of them again with its toggle. Web only.
 
 ## Completeness gate
 
