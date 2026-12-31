@@ -15,7 +15,7 @@ The Repair Request Builder turns a published inspection report into a contractor
 
 ## Where to find it
 
-On the agent view of the report (`/report/[slug]/agent`). A **Repair Request (N)** tray in the viewer's sidebar holds the builder, where N is the number of findings ticked.
+On the agent view of the report (`/report/[slug]/agent`). A **Repair Request (N)** tray in the viewer's sidebar holds the builder, where N is the number of findings ticked. Once a finding is ticked, a floating bar also appears at the bottom of the report: **N selected · Generate Repair Request**, with an **✕** that clears the selection. It shows on phones and desktop browsers, so the agent doesn't have to scroll back to the sidebar.
 
 ## How the builder works
 
@@ -24,7 +24,7 @@ On the agent view of the report (`/report/[slug]/agent`). A **Repair Request (N)
 As the agent reads the report, each finding has an **Add to Repair Request** checkbox (on the finding itself, not on extra photos grouped under it). Ticking adds the finding to the builder's working set.
 </Step>
 <Step title="Generate the draft">
-In the **Repair Request** tray in the sidebar, click **Generate Repair Request**. The AI reads the selected findings and drafts the request in a plain, actionable, contractor-ready voice. Each block corresponds to one finding and names the trade specialist appropriate for the work.
+Click **Generate Repair Request** on the floating bar, or in the **Repair Request** tray in the sidebar. The AI reads the selected findings and drafts the request in a plain, actionable, contractor-ready voice. Each block corresponds to one finding and names the trade specialist appropriate for the work.
 </Step>
 <Step title="Edit">
 Every block is editable. The agent can rewrite, add context, strike items, or add a cover note.
